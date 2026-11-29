@@ -6,7 +6,7 @@ CCNA practice lab: single-area OSPF across four routers, with R1 acting as an AS
 
 ## Topology
 
-![OSPF lab topology and tasks](lab-ospf.png)
+![OSPF lab topology and tasks](Lab OSPF.png)
 
 ```
 ISPR1 --(203.0.113.0/30)-- R1 --(10.0.12.0/30)-- R2
