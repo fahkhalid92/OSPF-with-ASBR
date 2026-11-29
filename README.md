@@ -2,7 +2,8 @@
 
 CCNA practice lab: single-area OSPF across four routers, with R1 acting as an ASBR that advertises a default route to the rest of the network.
 
-**File:** `Day 27 Lab - OSPF (Part 2) (1).pkt` (open with Cisco Packet Tracer)
+**File:** `OSPF.pkt`
+(open with Cisco Packet Tracer)
 
 ## Topology
 
